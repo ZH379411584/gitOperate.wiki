@@ -1,7 +1,7 @@
-rm  fileName                 物理删除文件
-git rm fileName              工作区删除文件记录
-git reset HEAD fileName      暂存区恢复到工作区
-git checkout -- fileName     文件恢复
+rm  fileName                        物理删除文件
+git rm fileName                     工作区删除文件记录
+git reset HEAD fileName             暂存区恢复到工作区
+git checkout -- fileName            文件恢复
 
 
 
